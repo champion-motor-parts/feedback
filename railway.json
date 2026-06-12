@@ -1,0 +1,10 @@
+.next
+node_modules
+*.db
+*.db-journal
+.env
+public/uploads/*
+!public/uploads/.gitkeep
+!public/uploads/demo-product-issue.svg
+!public/uploads/demo-installation.svg
+!public/uploads/demo-warranty.svg
